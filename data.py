@@ -5,7 +5,7 @@ product. The segments below (buyers and sellers) are an example from the
 fictional e-commerce sample study. Replace them with your own user groups.
 """
 
-APP_NAME = "VERBATIM IQ"
+APP_NAME = "VerbatimIQ"
 TAGLINE = "from interview notes to product bets"
 
 # Your user groups. Rules: lowercase, at least 2 characters, no spaces.

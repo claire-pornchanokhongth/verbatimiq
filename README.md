@@ -1,6 +1,6 @@
 # VerbatimIQ
 
-**From interview notes to product bets.**
+**From interview notes to product bets**
 
 VerbatimIQ is a terminal application that turns user interview transcripts into a ranked list of pain points. It counts people rather than quotes, scores each topic by how widely and how severely it is felt, and flags signals that rest on a single participant. It runs entirely on your own computer, uses only the Python standard library, and requires no installation, account, AI service, or internet connection.
 
@@ -145,7 +145,7 @@ On the first run, VerbatimIQ loads a fictional sample study, so every menu has d
     To start clean with your own data, use 7. Reset all data.
 
 ====================================================
-  VERBATIM IQ - from interview notes to product bets
+  VertabimIQ - from interview notes to product bets
 ====================================================
 Segments: buyers, sellers
 8 participants | 21 quotes
@@ -420,7 +420,7 @@ All figures are calculated from the saved quotes each time the report opens; non
 
 ```
 ====================================================
-  VERBATIM IQ - from interview notes to product bets
+  VertabimIQ - from interview notes to product bets
 ====================================================
 Segments: buyers, sellers
 9 participants | 26 quotes

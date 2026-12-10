@@ -7,7 +7,7 @@ import participants as parts
 import tagger
 import topics as topicmod
 import transcripts as tr
-from utils import (say, wrap, shorten, plural, ask, ok, err, info, warn, get_int, get_yes_no, get_date, parse_numbers,
+from utils import (say, wrap, print_list, shorten, plural, ask, ok, err, info, warn, get_int, get_yes_no, get_date, parse_numbers,
                    numbers_error, page_bounds, now_stamp, end_sentence, BackToMenu, GoBack, run_steps)
 
 OPTS = "[v] view all  [y] accept all  [e] edit  [n] skip  [b] back  [m] main menu"
@@ -94,8 +94,8 @@ def pick_files(store):
             if len(pending) > shown:
                 print(f"Showing the {shown} newest of {len(pending)} new files.")
             if skipped:
-                info(f"Skipped {plural(len(skipped), 'unreadable file')}: {', '.join(skipped)} "
-                     f"(only .txt, .md, or .docx).")
+                info(f"Skipped {plural(len(skipped), 'unreadable file')} (only .txt, .md, or .docx):")
+                print_list("    ", skipped, ".")
             print(f"[a] all new files ({len(pending)})  [r] refresh  [b] back  [m] main menu")
             limit = shown
         else:
@@ -604,7 +604,8 @@ def spot_check(store, result):
             sentence = person["sentences"][i]
             while True:
                 try:
-                    answer = ask(f"  {n} {topic:<18} \"{shorten(sentence, 200)}\"  (y/n): ")
+                    head = f"  {n} {topic:<18} "
+                    answer = ask(f"{head}\"{shorten(sentence, 200)}\"  (y/n): ", hang=" " * (len(head) + 1))
                 except GoBack:
                     answer = ""
                 except BackToMenu:

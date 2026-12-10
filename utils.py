@@ -112,10 +112,13 @@ def as_number(text):
     return None
 
 
-def ask(prompt, allow_back=True, allow_menu=True):
-    """Read one answer. Only spaces at the start and end are trimmed."""
+def ask(prompt, allow_back=True, allow_menu=True, hang=None):
+    """Read one answer. Only spaces at the start and end are trimmed.
+
+    hang: the indent for the second and later lines of a long prompt (default: the prompt's own indent).
+    """
     if len(prompt) > width():          # a long prompt is split between sentences; the answer goes after the last one
-        prompt = wrap(prompt.rstrip(), "", "") + " "
+        prompt = wrap(prompt.rstrip(), "", lead(prompt) if hang is None else hang) + " "
     while True:
         text = input(prompt).strip()
         if "\ufffd" not in text:
