@@ -1,0 +1,14 @@
+# Your own research data never goes to git.
+insights.json
+insights.tmp
+insights.broken.json
+backups/
+exports/
+errors.log
+transcripts/*
+!transcripts/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store

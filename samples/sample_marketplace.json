@@ -1,0 +1,633 @@
+{
+ "participants": {
+  "P01": {
+   "id": "P01",
+   "name": "Alice Smith",
+   "segment": "buyers"
+  },
+  "P02": {
+   "id": "P02",
+   "name": "Ben Carter",
+   "segment": "buyers"
+  },
+  "P03": {
+   "id": "P03",
+   "name": "Nina Park",
+   "segment": "buyers"
+  },
+  "P04": {
+   "id": "P04",
+   "name": "Somchai Jaidee",
+   "segment": "buyers"
+  },
+  "P05": {
+   "id": "P05",
+   "name": "Mali Wong",
+   "segment": "sellers"
+  },
+  "P06": {
+   "id": "P06",
+   "name": "Dan Lee",
+   "segment": "sellers"
+  },
+  "P07": {
+   "id": "P07",
+   "name": "Ploy Rattana",
+   "segment": "sellers"
+  },
+  "P08": {
+   "id": "P08",
+   "name": "Kanya Boon",
+   "segment": "sellers"
+  }
+ },
+ "interviews": {
+  "I01": {
+   "id": "I01",
+   "date": "2026-10-06",
+   "source": "sample",
+   "files": [],
+   "hashes": []
+  },
+  "I02": {
+   "id": "I02",
+   "date": "2026-10-08",
+   "source": "sample",
+   "files": [],
+   "hashes": []
+  },
+  "I03": {
+   "id": "I03",
+   "date": "2026-10-09",
+   "source": "sample",
+   "files": [],
+   "hashes": []
+  },
+  "I04": {
+   "id": "I04",
+   "date": "2026-10-13",
+   "source": "sample",
+   "files": [],
+   "hashes": []
+  },
+  "I05": {
+   "id": "I05",
+   "date": "2026-10-14",
+   "source": "sample",
+   "files": [],
+   "hashes": []
+  },
+  "I06": {
+   "id": "I06",
+   "date": "2026-10-16",
+   "source": "sample",
+   "files": [],
+   "hashes": []
+  },
+  "I07": {
+   "id": "I07",
+   "date": "2026-10-20",
+   "source": "sample",
+   "files": [],
+   "hashes": []
+  },
+  "I08": {
+   "id": "I08",
+   "date": "2026-10-22",
+   "source": "sample",
+   "files": [],
+   "hashes": []
+  }
+ },
+ "answers": [
+  {
+   "id": "A01",
+   "pid": "P01",
+   "interview": "I01",
+   "speakers": [
+    "sample"
+   ],
+   "text": "The app froze at payment and I didn't know if my order went through. The shipping fee was higher than the item itself. I usually shop on my phone during lunch. I never know when it'll arrive, but I still pay for express."
+  },
+  {
+   "id": "A02",
+   "pid": "P02",
+   "interview": "I02",
+   "speakers": [
+    "sample"
+   ],
+   "text": "The shipping fee doubles at checkout. I just close the app. I can't find the size filter, so I scroll through everything. Product photos load so slowly that I give up. My sister told me about the app. I hate that I can't save a cart for later."
+  },
+  {
+   "id": "A03",
+   "pid": "P03",
+   "interview": "I03",
+   "speakers": [
+    "sample"
+   ],
+   "text": "Some reviews look fake, so I'm worried the seller is a scam. The discount code never works at checkout. It crashed twice while I was paying. I wish there were more local brands."
+  },
+  {
+   "id": "A04",
+   "pid": "P04",
+   "interview": "I04",
+   "speakers": [
+    "sample"
+   ],
+   "text": "I compare the price on three apps because the fees change every time. The search results take forever to load on 4G. Signing up asked me to verify my phone twice. I mostly buy phone cases and small gadgets. The courier left the parcel at the wrong gate, but it was fine in the end."
+  },
+  {
+   "id": "A05",
+   "pid": "P05",
+   "interview": "I05",
+   "speakers": [
+    "sample"
+   ],
+   "text": "Every night I copy the orders into a spreadsheet by hand. When a buyer opens a dispute, I message support three times before anyone replies. I sell vintage clothes from my home."
+  },
+  {
+   "id": "A06",
+   "pid": "P06",
+   "interview": "I06",
+   "speakers": [
+    "sample"
+   ],
+   "text": "Support takes two days to reply, and the buyer gets angry with me. I retype the same product details for every listing. The seller dashboard is slow every evening. My shop has about two hundred products."
+  },
+  {
+   "id": "A07",
+   "pid": "P07",
+   "interview": "I07",
+   "speakers": [
+    "sample"
+   ],
+   "text": "Nobody in support can explain why my payout is late. The new listing fee makes cheap items not worth selling. Uploading ten photos crashes the app. Most of my buyers are students."
+  },
+  {
+   "id": "A08",
+   "pid": "P08",
+   "interview": "I08",
+   "speakers": [
+    "sample"
+   ],
+   "text": "I need a contact person, not a chat bot. The seller setup has too many steps before my first listing. I started selling online last year. Packing takes most of my weekend, but I don't mind it."
+  }
+ ],
+ "quotes": [
+  {
+   "id": "Q01",
+   "pid": "P01",
+   "answer_id": "A01",
+   "interview": "I01",
+   "topic": "speed-reliability",
+   "severity": 5,
+   "text": "The app froze at payment and I didn't know if my order went through.",
+   "added_at": "2026-10-06 10:00"
+  },
+  {
+   "id": "Q02",
+   "pid": "P01",
+   "answer_id": "A01",
+   "interview": "I01",
+   "topic": "pricing-value",
+   "severity": 4,
+   "text": "The shipping fee was higher than the item itself.",
+   "added_at": "2026-10-06 10:00"
+  },
+  {
+   "id": "Q03",
+   "pid": "P02",
+   "answer_id": "A02",
+   "interview": "I02",
+   "topic": "pricing-value",
+   "severity": 4,
+   "text": "The shipping fee doubles at checkout. I just close the app.",
+   "added_at": "2026-10-08 10:00"
+  },
+  {
+   "id": "Q04",
+   "pid": "P02",
+   "answer_id": "A02",
+   "interview": "I02",
+   "topic": "finding-things",
+   "severity": 3,
+   "text": "I can't find the size filter, so I scroll through everything.",
+   "added_at": "2026-10-08 10:00"
+  },
+  {
+   "id": "Q05",
+   "pid": "P02",
+   "answer_id": "A02",
+   "interview": "I02",
+   "topic": "speed-reliability",
+   "severity": 4,
+   "text": "Product photos load so slowly that I give up.",
+   "added_at": "2026-10-08 10:00"
+  },
+  {
+   "id": "Q06",
+   "pid": "P03",
+   "answer_id": "A03",
+   "interview": "I03",
+   "topic": "trust-safety",
+   "severity": 5,
+   "text": "Some reviews look fake, so I'm worried the seller is a scam.",
+   "added_at": "2026-10-09 10:00"
+  },
+  {
+   "id": "Q07",
+   "pid": "P03",
+   "answer_id": "A03",
+   "interview": "I03",
+   "topic": "pricing-value",
+   "severity": 3,
+   "text": "The discount code never works at checkout.",
+   "added_at": "2026-10-09 10:00"
+  },
+  {
+   "id": "Q08",
+   "pid": "P03",
+   "answer_id": "A03",
+   "interview": "I03",
+   "topic": "speed-reliability",
+   "severity": 4,
+   "text": "It crashed twice while I was paying.",
+   "added_at": "2026-10-09 10:00"
+  },
+  {
+   "id": "Q09",
+   "pid": "P04",
+   "answer_id": "A04",
+   "interview": "I04",
+   "topic": "pricing-value",
+   "severity": 3,
+   "text": "I compare the price on three apps because the fees change every time.",
+   "added_at": "2026-10-13 10:00"
+  },
+  {
+   "id": "Q10",
+   "pid": "P04",
+   "answer_id": "A04",
+   "interview": "I04",
+   "topic": "speed-reliability",
+   "severity": 4,
+   "text": "The search results take forever to load on 4G.",
+   "added_at": "2026-10-13 10:00"
+  },
+  {
+   "id": "Q11",
+   "pid": "P04",
+   "answer_id": "A04",
+   "interview": "I04",
+   "topic": "onboarding",
+   "severity": 2,
+   "text": "Signing up asked me to verify my phone twice.",
+   "added_at": "2026-10-13 10:00"
+  },
+  {
+   "id": "Q12",
+   "pid": "P05",
+   "answer_id": "A05",
+   "interview": "I05",
+   "topic": "manual-effort",
+   "severity": 5,
+   "text": "Every night I copy the orders into a spreadsheet by hand.",
+   "added_at": "2026-10-14 10:00"
+  },
+  {
+   "id": "Q13",
+   "pid": "P05",
+   "answer_id": "A05",
+   "interview": "I05",
+   "topic": "support-help",
+   "severity": 4,
+   "text": "When a buyer opens a dispute, I message support three times before anyone replies.",
+   "added_at": "2026-10-14 10:00"
+  },
+  {
+   "id": "Q14",
+   "pid": "P06",
+   "answer_id": "A06",
+   "interview": "I06",
+   "topic": "support-help",
+   "severity": 3,
+   "text": "Support takes two days to reply, and the buyer gets angry with me.",
+   "added_at": "2026-10-16 10:00"
+  },
+  {
+   "id": "Q15",
+   "pid": "P06",
+   "answer_id": "A06",
+   "interview": "I06",
+   "topic": "manual-effort",
+   "severity": 4,
+   "text": "I retype the same product details for every listing.",
+   "added_at": "2026-10-16 10:00"
+  },
+  {
+   "id": "Q16",
+   "pid": "P06",
+   "answer_id": "A06",
+   "interview": "I06",
+   "topic": "speed-reliability",
+   "severity": 3,
+   "text": "The seller dashboard is slow every evening.",
+   "added_at": "2026-10-16 10:00"
+  },
+  {
+   "id": "Q17",
+   "pid": "P07",
+   "answer_id": "A07",
+   "interview": "I07",
+   "topic": "support-help",
+   "severity": 4,
+   "text": "Nobody in support can explain why my payout is late.",
+   "added_at": "2026-10-20 10:00"
+  },
+  {
+   "id": "Q18",
+   "pid": "P07",
+   "answer_id": "A07",
+   "interview": "I07",
+   "topic": "pricing-value",
+   "severity": 3,
+   "text": "The new listing fee makes cheap items not worth selling.",
+   "added_at": "2026-10-20 10:00"
+  },
+  {
+   "id": "Q19",
+   "pid": "P07",
+   "answer_id": "A07",
+   "interview": "I07",
+   "topic": "speed-reliability",
+   "severity": 4,
+   "text": "Uploading ten photos crashes the app.",
+   "added_at": "2026-10-20 10:00"
+  },
+  {
+   "id": "Q20",
+   "pid": "P08",
+   "answer_id": "A08",
+   "interview": "I08",
+   "topic": "support-help",
+   "severity": 3,
+   "text": "I need a contact person, not a chat bot.",
+   "added_at": "2026-10-22 10:00"
+  },
+  {
+   "id": "Q21",
+   "pid": "P08",
+   "answer_id": "A08",
+   "interview": "I08",
+   "topic": "onboarding",
+   "severity": 3,
+   "text": "The seller setup has too many steps before my first listing.",
+   "added_at": "2026-10-22 10:00"
+  },
+  {
+   "id": "Q22",
+   "pid": "P01",
+   "answer_id": "A01",
+   "interview": "I01",
+   "topic": "unmatched",
+   "severity": null,
+   "text": "I usually shop on my phone during lunch.",
+   "added_at": "2026-10-06 10:00"
+  },
+  {
+   "id": "Q23",
+   "pid": "P01",
+   "answer_id": "A01",
+   "interview": "I01",
+   "topic": "unmatched",
+   "severity": null,
+   "text": "I never know when it'll arrive, but I still pay for express.",
+   "added_at": "2026-10-06 10:00"
+  },
+  {
+   "id": "Q24",
+   "pid": "P02",
+   "answer_id": "A02",
+   "interview": "I02",
+   "topic": "unmatched",
+   "severity": null,
+   "text": "My sister told me about the app.",
+   "added_at": "2026-10-08 10:00"
+  },
+  {
+   "id": "Q25",
+   "pid": "P03",
+   "answer_id": "A03",
+   "interview": "I03",
+   "topic": "unmatched",
+   "severity": null,
+   "text": "I wish there were more local brands.",
+   "added_at": "2026-10-09 10:00"
+  },
+  {
+   "id": "Q26",
+   "pid": "P04",
+   "answer_id": "A04",
+   "interview": "I04",
+   "topic": "unmatched",
+   "severity": null,
+   "text": "I mostly buy phone cases and small gadgets.",
+   "added_at": "2026-10-13 10:00"
+  },
+  {
+   "id": "Q27",
+   "pid": "P04",
+   "answer_id": "A04",
+   "interview": "I04",
+   "topic": "unmatched",
+   "severity": null,
+   "text": "The courier left the parcel at the wrong gate, but it was fine in the end.",
+   "added_at": "2026-10-13 10:00"
+  },
+  {
+   "id": "Q28",
+   "pid": "P05",
+   "answer_id": "A05",
+   "interview": "I05",
+   "topic": "unmatched",
+   "severity": null,
+   "text": "I sell vintage clothes from my home.",
+   "added_at": "2026-10-14 10:00"
+  },
+  {
+   "id": "Q29",
+   "pid": "P06",
+   "answer_id": "A06",
+   "interview": "I06",
+   "topic": "unmatched",
+   "severity": null,
+   "text": "My shop has about two hundred products.",
+   "added_at": "2026-10-16 10:00"
+  },
+  {
+   "id": "Q30",
+   "pid": "P07",
+   "answer_id": "A07",
+   "interview": "I07",
+   "topic": "unmatched",
+   "severity": null,
+   "text": "Most of my buyers are students.",
+   "added_at": "2026-10-20 10:00"
+  },
+  {
+   "id": "Q31",
+   "pid": "P08",
+   "answer_id": "A08",
+   "interview": "I08",
+   "topic": "unmatched",
+   "severity": null,
+   "text": "I started selling online last year.",
+   "added_at": "2026-10-22 10:00"
+  },
+  {
+   "id": "Q32",
+   "pid": "P08",
+   "answer_id": "A08",
+   "interview": "I08",
+   "topic": "unmatched",
+   "severity": null,
+   "text": "Packing takes most of my weekend, but I don't mind it.",
+   "added_at": "2026-10-22 10:00"
+  },
+  {
+   "id": "Q33",
+   "pid": "P02",
+   "answer_id": "A02",
+   "interview": "I02",
+   "topic": "unmatched",
+   "severity": null,
+   "text": "I hate that I can't save a cart for later.",
+   "added_at": "2026-10-08 10:00"
+  }
+ ],
+ "topics": {
+  "onboarding": {
+   "keywords": [
+    "sign up",
+    "signup",
+    "register",
+    "first time",
+    "confusing",
+    "verify",
+    "verification",
+    "setup",
+    "set up",
+    "tutorial",
+    "login",
+    "log in"
+   ],
+   "created": "",
+   "order": 0
+  },
+  "finding-things": {
+   "keywords": [
+    "search",
+    "can't find",
+    "cannot find",
+    "filter",
+    "menu",
+    "where is",
+    "scroll",
+    "category",
+    "find"
+   ],
+   "created": "",
+   "order": 1
+  },
+  "trust-safety": {
+   "keywords": [
+    "trust",
+    "scam",
+    "fake",
+    "safe",
+    "worried",
+    "privacy",
+    "accurate",
+    "fraud",
+    "real",
+    "review",
+    "reviews",
+    "suspicious",
+    "genuine"
+   ],
+   "created": "",
+   "order": 2
+  },
+  "pricing-value": {
+   "keywords": [
+    "price",
+    "prices",
+    "fee",
+    "fees",
+    "expensive",
+    "cost",
+    "discount",
+    "promo",
+    "charge",
+    "worth",
+    "shipping fee",
+    "cheap",
+    "coupon"
+   ],
+   "created": "",
+   "order": 3
+  },
+  "speed-reliability": {
+   "keywords": [
+    "slow",
+    "slower",
+    "crash",
+    "crashed",
+    "freeze",
+    "froze",
+    "load",
+    "loading",
+    "error",
+    "bug",
+    "late",
+    "lag",
+    "spinning",
+    "timeout"
+   ],
+   "created": "",
+   "order": 4
+  },
+  "manual-effort": {
+   "keywords": [
+    "manual",
+    "manually",
+    "every time",
+    "repeat",
+    "copy",
+    "spreadsheet",
+    "paperwork",
+    "by hand",
+    "retype",
+    "export"
+   ],
+   "created": "",
+   "order": 5
+  },
+  "support-help": {
+   "keywords": [
+    "support",
+    "help",
+    "reply",
+    "refund",
+    "contact",
+    "complaint",
+    "chat",
+    "agent",
+    "dispute",
+    "ticket"
+   ],
+   "created": "",
+   "order": 6
+  }
+ }
+}

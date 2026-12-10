@@ -715,4 +715,3 @@ The following situations can lead to errors, incorrect results, or partial suppo
 | 24 | **Transcripts without punctuation.** | Raw auto-captions often have no periods or question marks, so each speaker's turn becomes one very long sentence. A whole turn then gets one topic, and topics may be less precise. | Use a transcript with punctuation where possible; most transcription tools offer it. VerbatimIQ warns you when this happens. |
 | 25 | **A terminal that is not set to UTF-8.** | Thai, accented letters, and emoji cannot be read. VerbatimIQ asks you to type the entry again instead of saving garbled text. | Set the terminal to UTF-8 (the default on macOS, Linux, and modern Windows). |
 | 26 | **Editing data.py.** | A typing mistake, such as a missing bracket or quotation mark, stops VerbatimIQ from starting. | VerbatimIQ names the line with the problem. Fix it, or copy data.py again from the original project. |
-# verbatimiq
