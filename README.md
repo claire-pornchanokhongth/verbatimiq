@@ -82,7 +82,7 @@ If you see `command not found` (or `'python3' is not recognized` on Windows), in
 ### Step 2: Get the project (skip this step if you already have it)
 
 ```
-git clone <repository-url>
+git clone https://github.com/claire-pornchanokhongth/verbatimiq.git
 ```
 
 This creates a folder named `verbatimiq` in the folder your terminal is currently in.
