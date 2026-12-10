@@ -30,7 +30,7 @@ The detailed product and build specification is in [docs/SPEC.md](docs/SPEC.md).
 
 VerbatimIQ began at the **42 Bangkok KMITL Discovery Piscine: Core Python Programming**, an intensive coding camp in which participants learn Python by building small programs under strict rules.
 
-The camp closed with a **Rush**: a one-day team project in which each team designed and built a complete terminal application using only the Python standard library. The brief required a menu-driven workflow, lists and dictionaries, business rules written with conditional logic, loops, functions, at least two data-processing operations, input validation, and a full start-to-finish workflow. The Rush showed how much a small, well-scoped terminal program can do, and it left me wanting to apply the same constraints to a problem closer to my own work. 
+The camp closed with a **Rush**: a one-day team project in which each team designed and built a complete terminal application **using only the Python standard library**. The brief required a menu-driven workflow, lists and dictionaries, business rules written with conditional logic, loops, functions, at least two data-processing operations, input validation, and a full start-to-finish workflow. The Rush showed how much a small, well-scoped terminal program can do, and it left me wanting to apply the same constraints to a problem closer to my own work. 
 
 ### 1.1 Inpiration and goal
 
